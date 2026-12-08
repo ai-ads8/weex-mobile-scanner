@@ -1,22 +1,8 @@
 {
   "version": "v7",
-  "lastRun": 1796683522,
+  "lastRun": 1796716460,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "BTCUSDT:5m:LONG:1796683200000",
-      "symbol": "BTCUSDT",
-      "side": "LONG",
-      "score": 78,
-      "entry": 47904.2,
-      "stop": 47297.1,
-      "tp1": 49118.399999999994,
-      "mark": 47964.1,
-      "last": 47964.4,
-      "volume": 1.59,
-      "aligned": 3
-    }
-  ],
+  "setups": [],
   "sent": {}
 }

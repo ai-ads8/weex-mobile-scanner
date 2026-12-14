@@ -1,8 +1,22 @@
 {
   "version": "v7",
-  "lastRun": 1797213353,
+  "lastRun": 1797266912,
   "marketsOK": 15,
   "errors": [],
-  "setups": [],
+  "setups": [
+    {
+      "id": "NEARUSDT:5m:SHORT:1797266400000",
+      "symbol": "NEARUSDT",
+      "side": "SHORT",
+      "score": 45,
+      "entry": 2.424,
+      "stop": 2.518,
+      "tp1": 2.236,
+      "mark": 2.422,
+      "last": 2.422,
+      "volume": 1.69,
+      "aligned": 3
+    }
+  ],
   "sent": {}
 }

@@ -1,8 +1,22 @@
 {
   "version": "v7",
-  "lastRun": 1797502801,
+  "lastRun": 1797525788,
   "marketsOK": 15,
   "errors": [],
-  "setups": [],
+  "setups": [
+    {
+      "id": "TRXUSDT:5m:LONG:1797525300000",
+      "symbol": "TRXUSDT",
+      "side": "LONG",
+      "score": 56,
+      "entry": 0.28122,
+      "stop": 0.2803,
+      "tp1": 0.2830600000000001,
+      "mark": 0.28104,
+      "last": 0.28101,
+      "volume": 1.16,
+      "aligned": 3
+    }
+  ],
   "sent": {}
 }

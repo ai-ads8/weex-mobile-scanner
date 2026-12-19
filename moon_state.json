@@ -1,8 +1,22 @@
 {
   "version": "v7",
-  "lastRun": 1797672650,
+  "lastRun": 1797692880,
   "marketsOK": 15,
   "errors": [],
-  "setups": [],
+  "setups": [
+    {
+      "id": "ARBUSDT:5m:SHORT:1797692400000",
+      "symbol": "ARBUSDT",
+      "side": "SHORT",
+      "score": 65,
+      "entry": 0.1092,
+      "stop": 0.11073,
+      "tp1": 0.10614000000000003,
+      "mark": 0.1094,
+      "last": 0.1094,
+      "volume": 3.82,
+      "aligned": 2
+    }
+  ],
   "sent": {}
 }

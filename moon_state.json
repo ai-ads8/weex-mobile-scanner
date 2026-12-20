@@ -1,22 +1,8 @@
 {
   "version": "v7",
-  "lastRun": 1797765056,
+  "lastRun": 1797782893,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "UNIUSDT:5m:LONG:1797764700000",
-      "symbol": "UNIUSDT",
-      "side": "LONG",
-      "score": 75,
-      "entry": 4.505,
-      "stop": 4.472,
-      "tp1": 4.570999999999999,
-      "mark": 4.504,
-      "last": 4.503,
-      "volume": 1.8,
-      "aligned": 3
-    }
-  ],
+  "setups": [],
   "sent": {}
 }

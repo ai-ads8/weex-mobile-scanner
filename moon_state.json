@@ -1,8 +1,22 @@
 {
   "version": "v7",
-  "lastRun": 1798055988,
+  "lastRun": 1798070821,
   "marketsOK": 15,
   "errors": [],
-  "setups": [],
+  "setups": [
+    {
+      "id": "SUIUSDT:5m:LONG:1798070400000",
+      "symbol": "SUIUSDT",
+      "side": "LONG",
+      "score": 49,
+      "entry": 0.5735,
+      "stop": 0.5684,
+      "tp1": 0.5837,
+      "mark": 0.573,
+      "last": 0.5731,
+      "volume": 1.15,
+      "aligned": 2
+    }
+  ],
   "sent": {}
 }

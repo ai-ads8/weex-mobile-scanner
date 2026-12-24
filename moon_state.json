@@ -1,22 +1,117 @@
 {
   "version": "v7",
-  "lastRun": 1798070821,
+  "lastRun": 1798091756,
   "marketsOK": 15,
   "errors": [],
   "setups": [
     {
-      "id": "SUIUSDT:5m:LONG:1798070400000",
+      "id": "BTCUSDT:5m:LONG:1798091400000",
+      "symbol": "BTCUSDT",
+      "side": "LONG",
+      "score": 92,
+      "entry": 47804.6,
+      "stop": 47109.9,
+      "tp1": 49193.99999999999,
+      "mark": 47796.9,
+      "last": 47795.6,
+      "volume": 8.99,
+      "aligned": 3
+    },
+    {
+      "id": "ETHUSDT:5m:LONG:1798091400000",
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "score": 94,
+      "entry": 1545.86,
+      "stop": 1527.73,
+      "tp1": 1582.1199999999997,
+      "mark": 1545.76,
+      "last": 1545.76,
+      "volume": 7.44,
+      "aligned": 3
+    },
+    {
+      "id": "SOLUSDT:5m:LONG:1798091400000",
+      "symbol": "SOLUSDT",
+      "side": "LONG",
+      "score": 83,
+      "entry": 59.66,
+      "stop": 59.01,
+      "tp1": 60.959999999999994,
+      "mark": 59.67,
+      "last": 59.67,
+      "volume": 2.21,
+      "aligned": 3
+    },
+    {
+      "id": "HBARUSDT:5m:LONG:1798091400000",
+      "symbol": "HBARUSDT",
+      "side": "LONG",
+      "score": 52,
+      "entry": 0.04609,
+      "stop": 0.04533,
+      "tp1": 0.04760999999999999,
+      "mark": 0.04608,
+      "last": 0.04607,
+      "volume": 1.21,
+      "aligned": 2
+    },
+    {
+      "id": "UNIUSDT:5m:LONG:1798091400000",
+      "symbol": "UNIUSDT",
+      "side": "LONG",
+      "score": 68,
+      "entry": 4.431,
+      "stop": 4.372,
+      "tp1": 4.549,
+      "mark": 4.431,
+      "last": 4.431,
+      "volume": 1.22,
+      "aligned": 3
+    },
+    {
+      "id": "INJUSDT:5m:LONG:1798091400000",
+      "symbol": "INJUSDT",
+      "side": "LONG",
+      "score": 68,
+      "entry": 5.031,
+      "stop": 4.962,
+      "tp1": 5.169,
+      "mark": 5.042,
+      "last": 5.042,
+      "volume": 1.16,
+      "aligned": 3
+    },
+    {
+      "id": "SUIUSDT:5m:LONG:1798091400000",
       "symbol": "SUIUSDT",
       "side": "LONG",
-      "score": 49,
-      "entry": 0.5735,
-      "stop": 0.5684,
-      "tp1": 0.5837,
-      "mark": 0.573,
-      "last": 0.5731,
-      "volume": 1.15,
-      "aligned": 2
+      "score": 69,
+      "entry": 0.5736,
+      "stop": 0.5673,
+      "tp1": 0.5861999999999999,
+      "mark": 0.5733,
+      "last": 0.5733,
+      "volume": 1.17,
+      "aligned": 3
+    },
+    {
+      "id": "NEARUSDT:5m:LONG:1798091400000",
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "score": 77,
+      "entry": 2.223,
+      "stop": 2.19,
+      "tp1": 2.2889999999999997,
+      "mark": 2.224,
+      "last": 2.223,
+      "volume": 2.33,
+      "aligned": 3
     }
   ],
-  "sent": {}
+  "sent": {
+    "ETHUSDT:5m:LONG:1798091400000": 1798091756,
+    "BTCUSDT:5m:LONG:1798091400000": 1798091756,
+    "SOLUSDT:5m:LONG:1798091400000": 1798091756
+  }
 }

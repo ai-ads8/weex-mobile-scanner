@@ -1,23 +1,9 @@
 {
   "version": "v7",
-  "lastRun": 1798274523,
+  "lastRun": 1798298241,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "HBARUSDT:5m:SHORT:1798274100000",
-      "symbol": "HBARUSDT",
-      "side": "SHORT",
-      "score": 50,
-      "entry": 0.04658,
-      "stop": 0.04704,
-      "tp1": 0.04566000000000001,
-      "mark": 0.04658,
-      "last": 0.04658,
-      "volume": 1.19,
-      "aligned": 2
-    }
-  ],
+  "setups": [],
   "sent": {
     "ETHUSDT:5m:LONG:1798091400000": 1798091756,
     "BTCUSDT:5m:LONG:1798091400000": 1798091756,

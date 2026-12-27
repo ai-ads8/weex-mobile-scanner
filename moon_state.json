@@ -1,36 +1,9 @@
 {
   "version": "v7",
-  "lastRun": 1798337700,
+  "lastRun": 1798361712,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "SOLUSDT:5m:SHORT:1798337400000",
-      "symbol": "SOLUSDT",
-      "side": "SHORT",
-      "score": 76,
-      "entry": 59.61,
-      "stop": 60.03,
-      "tp1": 58.769999999999996,
-      "mark": 59.61,
-      "last": 59.61,
-      "volume": 1.36,
-      "aligned": 3
-    },
-    {
-      "id": "QNTUSDT:5m:SHORT:1798337400000",
-      "symbol": "QNTUSDT",
-      "side": "SHORT",
-      "score": 76,
-      "entry": 117.78,
-      "stop": 119.01,
-      "tp1": 115.32,
-      "mark": 117.78,
-      "last": 117.78,
-      "volume": 1.35,
-      "aligned": 3
-    }
-  ],
+  "setups": [],
   "sent": {
     "ETHUSDT:5m:LONG:1798091400000": 1798091756,
     "BTCUSDT:5m:LONG:1798091400000": 1798091756,

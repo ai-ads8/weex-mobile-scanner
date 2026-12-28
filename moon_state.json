@@ -1,36 +1,9 @@
 {
   "version": "v7",
-  "lastRun": 1798461166,
+  "lastRun": 1798498501,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "XRPUSDT:5m:SHORT:1798460700000",
-      "symbol": "XRPUSDT",
-      "side": "SHORT",
-      "score": 78,
-      "entry": 0.7626,
-      "stop": 0.7711,
-      "tp1": 0.7455999999999998,
-      "mark": 0.7647,
-      "last": 0.7646,
-      "volume": 2.55,
-      "aligned": 3
-    },
-    {
-      "id": "QNTUSDT:5m:SHORT:1798460700000",
-      "symbol": "QNTUSDT",
-      "side": "SHORT",
-      "score": 60,
-      "entry": 113.34,
-      "stop": 114.41,
-      "tp1": 111.20000000000002,
-      "mark": 113.72,
-      "last": 113.68,
-      "volume": 1.11,
-      "aligned": 3
-    }
-  ],
+  "setups": [],
   "sent": {
     "ETHUSDT:5m:LONG:1798091400000": 1798091756,
     "BTCUSDT:5m:LONG:1798091400000": 1798091756,

@@ -1,8 +1,48 @@
 {
   "version": "v7",
-  "lastRun": 1798710867,
+  "lastRun": 1798738719,
   "marketsOK": 15,
   "errors": [],
-  "setups": [],
+  "setups": [
+    {
+      "id": "HBARUSDT:5m:SHORT:1798738200000",
+      "symbol": "HBARUSDT",
+      "side": "SHORT",
+      "score": 49,
+      "entry": 0.04275,
+      "stop": 0.04376,
+      "tp1": 0.04073000000000001,
+      "mark": 0.04284,
+      "last": 0.04284,
+      "volume": 1.26,
+      "aligned": 3
+    },
+    {
+      "id": "INJUSDT:5m:SHORT:1798738200000",
+      "symbol": "INJUSDT",
+      "side": "SHORT",
+      "score": 36,
+      "entry": 4.945,
+      "stop": 5.069,
+      "tp1": 4.697000000000001,
+      "mark": 4.972,
+      "last": 4.972,
+      "volume": 1.46,
+      "aligned": 2
+    },
+    {
+      "id": "ADAUSDT:5m:SHORT:1798738200000",
+      "symbol": "ADAUSDT",
+      "side": "SHORT",
+      "score": 48,
+      "entry": 0.1231,
+      "stop": 0.1271,
+      "tp1": 0.11510000000000002,
+      "mark": 0.1234,
+      "last": 0.1234,
+      "volume": 3.09,
+      "aligned": 2
+    }
+  ],
   "sent": {}
 }

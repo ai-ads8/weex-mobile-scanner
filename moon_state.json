@@ -1,23 +1,9 @@
 {
   "version": "v7",
-  "lastRun": 1798849844,
+  "lastRun": 1798873121,
   "marketsOK": 15,
   "errors": [],
-  "setups": [
-    {
-      "id": "OPUSDT:5m:SHORT:1798849500000",
-      "symbol": "OPUSDT",
-      "side": "SHORT",
-      "score": 81,
-      "entry": 0.06005,
-      "stop": 0.06182,
-      "tp1": 0.05651,
-      "mark": 0.05999,
-      "last": 0.06001,
-      "volume": 6.05,
-      "aligned": 3
-    }
-  ],
+  "setups": [],
   "sent": {
     "OPUSDT:5m:SHORT:1798849500000": 1798849844
   }
